@@ -1,0 +1,22 @@
+{
+  "people": [
+    {
+      "name": "Ana",
+      "team": "Platform",
+      "loadPct": 118,
+      "meetingsH": 14,
+      "focusH": 6,
+      "blockers": 3,
+      "queue": 9
+    },
+    {
+      "name": "Diego",
+      "team": "Product",
+      "loadPct": 74,
+      "meetingsH": 6,
+      "focusH": 20,
+      "blockers": 0,
+      "queue": 3
+    }
+  ]
+}
